@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E17"/>
+      <stop offset="50%" stop-color="#111726"/>
+      <stop offset="100%" stop-color="#0D131F"/>
+    </linearGradient>
+    
+    <radialGradient id="ruby-glow" cx="85%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#E63946" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#E63946" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blue-glow" cx="15%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card Glass Gradient -->
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2333" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#121824" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <!-- Card Border Gradient -->
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D3E59"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+
+    <!-- Accent Gradients -->
+    <linearGradient id="ruby-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E63946"/>
+      <stop offset="100%" stop-color="#FF6B6B"/>
+    </linearGradient>
+
+    <linearGradient id="gold-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4A261"/>
+      <stop offset="100%" stop-color="#E76F51"/>
+    </linearGradient>
+
+    <linearGradient id="cyan-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <linearGradient id="purple-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+
+    <!-- Shadow Filter -->
+    <filter id="drop-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <style>
+    .badge-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #E63946; letter-spacing: 1.5px; }
+    .title-main { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 40px; font-weight: 800; fill: #FFFFFF; letter-spacing: -0.5px; }
+    .title-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; fill: #94A3B8; }
+    .card-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 23px; font-weight: 700; fill: #FFFFFF; }
+    .card-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #94A3B8; letter-spacing: 0.2px; }
+    .card-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #64748B; }
+  </style>
+
+  <!-- Background Base -->
+  <rect width="1200" height="440" rx="16" fill="url(#bg-grad)" />
+  <rect width="1200" height="440" rx="16" fill="url(#ruby-glow)" />
+  <rect width="1200" height="440" rx="16" fill="url(#blue-glow)" />
+  <rect width="1200" height="440" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle Geometric Grid / Accents -->
+  <g opacity="0.15">
+    <circle cx="1080" cy="110" r="130" fill="none" stroke="#E63946" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <circle cx="1080" cy="110" r="75" fill="none" stroke="#38BDF8" stroke-width="1"/>
+    <path d="M 980 180 L 1180 30" stroke="#E63946" stroke-width="1.5" stroke-dasharray="2 4"/>
+  </g>
+
+  <!-- Header Category Badge -->
+  <g transform="translate(60, 44)">
+    <rect width="320" height="30" rx="15" fill="#1E1926" stroke="#E63946" stroke-width="1" stroke-opacity="0.4"/>
+    <circle cx="16" cy="15" r="4" fill="#E63946" />
+    <text x="30" y="19.5" class="badge-text">PORTFOLIO PROJECT · E-COMMERCE</text>
+  </g>
+
+  <!-- Main Headline & Subtitle -->
+  <text x="60" y="122" class="title-main">Olist Brazilian E-Commerce Analytics</text>
+  <text x="60" y="156" class="title-sub">End-to-End ELT Pipeline · Star/Snowflake Relational Modeling · 30 SQL Queries · Power BI Executive Storytelling</text>
+
+  <!-- 4 Feature / Metric Glass Cards (Evenly Spaced & Centered) -->
+  <g transform="translate(60, 200)">
+    <!-- Card 1: Orders -->
+    <g transform="translate(0, 0)" filter="url(#drop-shadow)">
+      <rect width="252" height="180" rx="12" fill="url(#card-grad)" stroke="url(#card-border)" stroke-width="1.2"/>
+      <rect x="0" y="0" width="252" height="4" rx="2" fill="url(#ruby-accent)"/>
+      
+      <!-- Icon: Shopping Cart -->
+      <g transform="translate(24, 24)" fill="none" stroke="#E63946" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="8" cy="18" r="1.5" fill="#E63946"/>
+        <circle cx="16" cy="18" r="1.5" fill="#E63946"/>
+        <path d="M1 1h3l2.4 11.5a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L19 4H5"/>
+      </g>
+      
+      <text x="24" y="85" class="card-val">99,441</text>
+      <text x="24" y="114" class="card-lbl">Total Orders Analyzed</text>
+      <text x="24" y="140" class="card-sub">Sep 2016 – Aug 2018</text>
+    </g>
+
+    <!-- Card 2: Gross Revenue -->
+    <g transform="translate(276, 0)" filter="url(#drop-shadow)">
+      <rect width="252" height="180" rx="12" fill="url(#card-grad)" stroke="url(#card-border)" stroke-width="1.2"/>
+      <rect x="0" y="0" width="252" height="4" rx="2" fill="url(#gold-accent)"/>
+      
+      <!-- Icon: Currency / Financial Trend -->
+      <g transform="translate(24, 24)" fill="none" stroke="#F4A261" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 17l6-6 4 4 8-8"/>
+        <path d="M14 7h6v6"/>
+      </g>
+      
+      <text x="24" y="85" class="card-val">R$ 15.84M</text>
+      <text x="24" y="114" class="card-lbl">Gross Revenue</text>
+      <text x="24" y="140" class="card-sub">R$ 15.42M Delivered (97%)</text>
+    </g>
+
+    <!-- Card 3: PostgreSQL ELT -->
+    <g transform="translate(552, 0)" filter="url(#drop-shadow)">
+      <rect width="252" height="180" rx="12" fill="url(#card-grad)" stroke="url(#card-border)" stroke-width="1.2"/>
+      <rect x="0" y="0" width="252" height="4" rx="2" fill="url(#cyan-accent)"/>
+      
+      <!-- Icon: Database Cylinder -->
+      <g transform="translate(24, 24)" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+        <ellipse cx="10" cy="5" rx="9" ry="3"/>
+        <path d="M1 5v6c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/>
+        <path d="M1 11v6c0 1.66 4.03 3 9 3s9-1.34 9-3v-6"/>
+      </g>
+      
+      <text x="24" y="85" class="card-val">PostgreSQL 18</text>
+      <text x="24" y="114" class="card-lbl">ELT &amp; Schema Engine</text>
+      <text x="24" y="140" class="card-sub">7 PKs · 6 FKs · EXPLAIN Plan</text>
+    </g>
+
+    <!-- Card 4: Power BI DAX -->
+    <g transform="translate(828, 0)" filter="url(#drop-shadow)">
+      <rect width="252" height="180" rx="12" fill="url(#card-grad)" stroke="url(#card-border)" stroke-width="1.2"/>
+      <rect x="0" y="0" width="252" height="4" rx="2" fill="url(#purple-accent)"/>
+      
+      <!-- Icon: Dashboard Bar Chart -->
+      <g transform="translate(24, 24)" fill="none" stroke="#C084FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="10" width="3" height="8" rx="0.5"/>
+        <rect x="8" y="4" width="3" height="14" rx="0.5"/>
+        <rect x="14" y="7" width="3" height="11" rx="0.5"/>
+      </g>
+      
+      <text x="24" y="85" class="card-val">Power BI</text>
+      <text x="24" y="114" class="card-lbl">DAX &amp; Storytelling</text>
+      <text x="24" y="140" class="card-sub">3 Executive Pages · Pareto</text>
+    </g>
+  </g>
+</svg>
