@@ -100,6 +100,10 @@ The underlying **PostgreSQL database** utilizes a normalized relational schema w
 | `products_clean` | 32,951 | Normalized Dimension Table (Snowflake branch) |
 | `sellers_clean` | 3,095 | Dimension Table (Snowflake branch) |
 
+* **Standalone Tables in Model View:**
+  * `geolocation_clean`: 1M+ coordinate lookup dataset, kept unlinked to optimize dashboard load performance and avoid memory overhead.
+  * `Seller Concentration`: Dedicated summary table powering the Page 3 seller concentration visual (50/50 revenue split).
+
 ---
 
 ## 📊 Business Analysis — 30 SQL Queries
