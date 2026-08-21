@@ -105,6 +105,8 @@ The underlying **PostgreSQL database** utilizes a normalized relational schema w
 * Standalone Spatial Table: [ geolocation ] (Brazilian zip code & coordinate reference)
 ```
 
+<img src="assets/readme/powerbi_model.png" width="100%" alt="Power BI Star and Snowflake Semantic Model View">
+
 **Post-Cleaning Table Volume & Entity Roles:**
 
 | Table | Records | Role in Architecture |
