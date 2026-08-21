@@ -86,25 +86,6 @@ The data pipeline followed an in-database **Extract → Load → Transform (ELT)
 
 The underlying **PostgreSQL database** utilizes a normalized relational schema with primary and foreign key constraints enforcing referential integrity. In **Power BI**, the data is modeled as a **Star/Snowflake hybrid semantic model** with selective bidirectional cross-filtering context propagation:
 
-```
-[ category_translation ] (1)
-           │
-           ▼ (*)
-[ products_clean       ] (1) ──┐
-                               ▼ (*)
-[ sellers_clean        ] (1) ──► [ order_items_clean ] (*) 
-                                          │
-                                          ▼ (1)
-[ customers_clean      ] (1) ────► [   orders_clean    ] (Central Hub)
-                                    │             │
-                            (1) ──► │             │ ◄── (1)
-                                    ▼ (*)         ▼ (*)
-                           [ payments_clean ]  [ reviews_clean ]
-
-────────────────────────────────────────────────────────────────────────
-* Standalone Spatial Table: [ geolocation ] (Brazilian zip code & coordinate reference)
-```
-
 <img src="assets/readme/powerbi_model.png" width="100%" alt="Power BI Star and Snowflake Semantic Model View">
 
 **Post-Cleaning Table Volume & Entity Roles:**
